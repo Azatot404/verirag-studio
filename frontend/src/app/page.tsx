@@ -204,6 +204,7 @@ export default function VeriRAGStudioPage() {
   const [query, setQuery] = useState<string>(COPY.ru.samples[0]);
   const [mode, setMode] = useState<RetrievalMode>("hybrid");
   const [provider, setProvider] = useState<ProviderType>("mock");
+  const [providerInitialized, setProviderInitialized] = useState(false);
   const [topK, setTopK] = useState(4);
   const [streaming, setStreaming] = useState(false);
   const [streamedAnswer, setStreamedAnswer] = useState("");
@@ -233,6 +234,10 @@ export default function VeriRAGStudioPage() {
         api.getEvalHistory(),
       ]);
       setHealth(h);
+      if (!providerInitialized && (h.provider === "mock" || h.provider === "ollama" || h.provider === "openai")) {
+        setProvider(h.provider);
+        setProviderInitialized(true);
+      }
       setDocs(d);
       setTraces(tr);
       setEvalRuns(e);
