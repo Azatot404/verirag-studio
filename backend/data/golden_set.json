@@ -38,5 +38,29 @@
     "expected_keywords": [],
     "should_abstain": true,
     "reference_answer": "Abstention expected: not present in the knowledge base."
+  },
+  {
+    "case_id": "eval-ru-01",
+    "query": "Какие локальные движки инференса и модели одобрены для конфиденциальных данных?",
+    "expected_doc_titles": ["Локальные LLM и контур безопасности (RU)"],
+    "expected_keywords": ["Ollama", "vLLM", "Qwen"],
+    "should_abstain": false,
+    "reference_answer": "Используются локальные движки Ollama и vLLM с моделями Qwen 2.5, Llama 3 и DeepSeek."
+  },
+  {
+    "case_id": "eval-ru-02",
+    "query": "Как устроена синхронизация MES/APS с 1С:ERP и авторизация?",
+    "expected_doc_titles": ["Регламент MES/APS и синхронизация с 1С:ERP (RU)"],
+    "expected_keywords": ["Redis", "OIDC", "1С:ERP"],
+    "should_abstain": false,
+    "reference_answer": "Синхронизация с 1С:ERP выполняется асинхронно через очереди Redis, а авторизация через OIDC и JWT RSA-256."
+  },
+  {
+    "case_id": "eval-ru-03",
+    "query": "Какой курс биткоина заложен в бюджет корпоратива на Марсе?",
+    "expected_doc_titles": [],
+    "expected_keywords": [],
+    "should_abstain": true,
+    "reference_answer": "Ожидается отказ от ответа: информации нет в базе знаний."
   }
 ]

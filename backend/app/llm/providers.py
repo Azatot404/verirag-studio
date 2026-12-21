@@ -136,7 +136,9 @@ class DeterministicMockProvider(BaseLLMProvider):
         question = q_match.group(1).strip() if q_match else user_prompt
         stop_words = {
             "the", "and", "for", "are", "what", "which", "how", "does", "with", "from",
-            "that", "this", "have", "not", "into", "about", "exact", "что", "как", "для", "или",
+            "that", "this", "have", "not", "into", "about", "exact",
+            "что", "как", "для", "или", "какие", "какой", "какая", "где", "когда",
+            "почему", "зачем", "сколько", "есть", "при", "под", "над", "про", "этого",
         }
         q_tokens = {t for t in _tokenize(question) if len(t) > 2 and t not in stop_words}
 

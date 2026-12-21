@@ -17,8 +17,8 @@ def test_health_and_seeded_documents(client: TestClient) -> None:
     assert resp.status_code == 200
     data = resp.json()
     assert data["status"] == "ok"
-    assert data["documents"] >= 4
-    assert data["chunks"] >= 4
+    assert data["documents"] >= 8
+    assert data["chunks"] >= 8
 
 
 def test_ingest_query_and_delete_lifecycle(client: TestClient) -> None:
@@ -75,7 +75,7 @@ def test_golden_set_eval_regression_gate(client: TestClient) -> None:
     resp = client.post("/api/v1/evals/run", json={"mode": "hybrid", "top_k": 4})
     assert resp.status_code == 200
     summary = resp.json()
-    assert summary["total_cases"] == 5
+    assert summary["total_cases"] == 8
     assert summary["pass_rate"] >= 0.8
     assert summary["avg_faithfulness"] >= 4.0
     assert summary["avg_recall_at_k"] >= 0.8

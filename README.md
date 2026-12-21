@@ -1,5 +1,7 @@
 # VeriRAG Studio
 
+**Language / Язык:** English | [Русский](README.ru.md)
+
 **Hybrid RAG & LLM Evaluation Workbench** built with **Python (FastAPI, Pydantic v2)**, **Next.js (TypeScript, Tailwind CSS)**, **Qdrant / In-Memory Vector Store**, **Okapi BM25 + Reciprocal Rank Fusion (RRF)**, and **Automated LLM-as-a-Judge Evals**.
 
 Designed for production AI Engineering workflows: closed-loop local inference (**Ollama / vLLM** with Qwen, Llama, DeepSeek), OpenAI-compatible APIs, strict inline citations `[1]`, hallucination abstention, SSE token streaming, span-level tracing, and CI-ready golden-set evaluation gates.
