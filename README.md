@@ -94,3 +94,9 @@ cd frontend && npm run typecheck && npm run build
 | `POST` | `/api/v1/query/stream` | SSE streaming RAG query |
 | `POST` | `/api/v1/evals/run` | Execute golden-set evaluation suite |
 | `GET` | `/api/v1/traces` | Inspect recent execution traces |
+
+---
+
+## License
+
+This project is licensed under the **PolyForm Noncommercial License 1.0.0** ([LICENSE](./LICENSE)) — noncommercial use, study, and evaluation are permitted. Any commercial use requires prior written permission from the author.
