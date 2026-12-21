@@ -1,0 +1,18 @@
+[project]
+name = "verirag-studio"
+version = "0.1.0"
+description = "Hybrid RAG & LLM Evaluation Studio with BM25+Vector RRF, Ollama/vLLM/OpenAI support, and LLM-as-a-Judge"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py39"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B008"]

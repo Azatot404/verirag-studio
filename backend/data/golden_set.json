@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "eval-01",
+    "query": "How does VeriRAG combine BM25 and dense vector search?",
+    "expected_doc_titles": ["VeriRAG Architecture & Retrieval Spec"],
+    "expected_keywords": ["Reciprocal Rank Fusion", "RRF", "BM25"],
+    "should_abstain": false,
+    "reference_answer": "VeriRAG combines dense vector search and Okapi BM25 lexical search using Reciprocal Rank Fusion (RRF) with k=60."
+  },
+  {
+    "case_id": "eval-02",
+    "query": "Which local inference engines and models are approved for confidential data?",
+    "expected_doc_titles": ["Closed-Loop LLM Security Policy"],
+    "expected_keywords": ["Ollama", "vLLM", "Qwen"],
+    "should_abstain": false,
+    "reference_answer": "Confidential data must be processed on-premise via Ollama or vLLM using approved open-weights models such as Qwen, Llama, or DeepSeek."
+  },
+  {
+    "case_id": "eval-03",
+    "query": "What are the production uptime SLO and p95 latency targets?",
+    "expected_doc_titles": ["Production SLO & Incident Runbook"],
+    "expected_keywords": ["99.9%", "latency", "p95"],
+    "should_abstain": false,
+    "reference_answer": "Production services target 99.9% uptime and p95 retrieval latency under 150ms."
+  },
+  {
+    "case_id": "eval-04",
+    "query": "How is authentication handled across internal services?",
+    "expected_doc_titles": ["Auth Core & SSO Integration Guide"],
+    "expected_keywords": ["OIDC", "JWT", "RSA"],
+    "should_abstain": false,
+    "reference_answer": "Auth Core provides centralized SSO via OIDC and signs tokens with RSA-256 JWTs."
+  },
+  {
+    "case_id": "eval-05",
+    "query": "What is the exact price of the Enterprise Platinum plan in Mars?",
+    "expected_doc_titles": [],
+    "expected_keywords": [],
+    "should_abstain": true,
+    "reference_answer": "Abstention expected: not present in the knowledge base."
+  }
+]
